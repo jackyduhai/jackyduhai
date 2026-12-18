@@ -10,9 +10,10 @@
 
 **[transport-management](https://github.com/jackyduhai/transport-management)** · 运费计算与结算系统
 
-- 覆盖「发货单录入 → 报价规则匹配 → 计费单生成 → 确认/签字/收款 → 导出对账单」全业务链路
-- PHP + 轻量 Router 分层架构，JWT 鉴权与三级角色权限
-- 重量阶梯计价、特殊运输自动加价、多类型费用引擎；内置 JSON 文件库也可切换 MySQL
+- 覆盖「发货单录入（含图片 OCR）→ 运费规则匹配 → 报价单生成 → 合并计费 → 回执跟踪 → 导出对账单」全业务链路
+- Laravel 10 + Sanctum 令牌鉴权，角色与细粒度权限控制；Vue 3 + Element Plus 管理端
+- 「区域 × 车型」运价矩阵，支持阶梯单价 / 阶梯固定价 / 一口价；其他费用支持按次、按重量、按数量、按批次计费
+- 运输周期推算预计到达日期与交付及时率；默认 SQLite 开箱可用，也可切换 MySQL
 
 **[park](https://github.com/jackyduhai/park)** · 智慧停车巡检系统
 
@@ -38,7 +39,7 @@
 ### 🛠 技术栈
 
 - **后端**：PHP / Laravel / MySQL / Redis
-- **前端**：微信小程序、原生 JavaScript
+- **前端**：Vue 3 / Element Plus、微信小程序、原生 JavaScript
 - **关注**：AI 友好的内容架构、生成式引擎优化（GEO）
 
 ---
